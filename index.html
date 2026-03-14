@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Estoura Balões</title>
+  <link rel="stylesheet" href="style.css"/>
+</head>
+<body>
+
+  <header class="header">
+    <div class="header__info">
+      <span class="label">pontos</span>
+      <span class="value" id="score">0</span>
+    </div>
+    <h1 class="header__title">Estoura Balões</h1>
+    <div class="header__info">
+      <span class="label">tempo</span>
+      <span class="value" id="timer">30</span>
+    </div>
+  </header>
+
+  <main class="arena" id="arena"></main>
+
+  <div class="overlay" id="overlay">
+    <div class="overlay__card">
+      <p class="overlay__emoji">🎈</p>
+      <h2 class="overlay__title" id="overlayTitle">Pronta para jogar?</h2>
+      <p class="overlay__sub" id="overlaySub">Estoure o máximo de balões em 30 segundos!</p>
+      <button class="overlay__btn" id="startBtn">Começar</button>
+    </div>
+  </div>
+
+  <div class="combo-msg" id="comboMsg"></div>
+
+  <script src="script.js"></script>
+</body>
+</html>
